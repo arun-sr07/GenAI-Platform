@@ -1,0 +1,51 @@
+Question,Option A,Option B,Option C,Option D,Answer
+What does GenAI stand for?,Generative Artificial Intelligence,Generalized Artificial Intelligence,Generic AI,General AI,Generative Artificial Intelligence
+Which model type is most commonly used in GenAI?,Transformers,Decision Trees,Random Forest,SVM,Transformers
+Which company developed GPT models?,OpenAI,Google,Meta,Amazon,OpenAI
+What is the main purpose of GenAI?,Generating new content,Sorting data,Database indexing,Encrypting data,Generating new content
+Which of these is a GenAI application?,Text-to-Image,Sorting Algorithms,Database Queries,Web Crawlers,Text-to-Image
+Which model powers ChatGPT?,GPT,BERT,ResNet,LSTM,GPT
+Which technique helps GenAI generate coherent text?,Attention mechanism,Clustering,Regression,Filtering,Attention mechanism
+Which company developed Bard (Gemini)?,Google,OpenAI,Meta,Microsoft,Google
+Which company developed LLaMA models?,Meta,Google,OpenAI,IBM,Meta
+What is a hallucination in GenAI?,Incorrect output,Fast response,Memory recall,Duplicate answer,Incorrect output
+Which framework is widely used for GenAI?,PyTorch,Angular,Django,Spring Boot,PyTorch
+What does fine-tuning do in GenAI?,Adapts model to specific data,Encrypts data,Deletes duplicates,Cleans datasets,Adapts model to specific data
+What is prompt engineering?,Crafting inputs to guide AI,Encrypting data,Debugging,Optimizing servers,Crafting inputs to guide AI
+Which type of data is used in GenAI training?,Large-scale unstructured data,Only structured data,Only tabular data,Only numerical data,Large-scale unstructured data
+Which GenAI tool converts text into images?,Stable Diffusion,NumPy,Pandas,Scikit-learn,Stable Diffusion
+What is the major risk of GenAI?,Bias and misinformation,Sorting speed,Database crash,Syntax errors,Bias and misinformation
+Which open-source GenAI model is popular?,Falcon,GPT-4,Claude,Gemini,Falcon
+Which GenAI use case helps coders?,Code generation,Sorting logs,Compiling errors,File compression,Code generation
+Which company created Claude?,Anthropic,OpenAI,Google,Meta,Anthropic
+What does RAG stand for in GenAI?,Retrieval-Augmented Generation,Random AI Generation,Resource Allocation Grid,Recursive AI Guide,Retrieval-Augmented Generation
+Which GenAI technique uses embeddings?,Vector search,Sorting,Encryption,Data compression,Vector search
+What is zero-shot learning in GenAI?,Solving tasks without training examples,Solving only math problems,Running with no GPU,Encrypting text,Solving tasks without training examples
+What is few-shot learning in GenAI?,Learning with few examples,Learning without GPU,Learning after deployment,Memory optimization,Learning with few examples
+Which GenAI application converts text to speech?,TTS systems,OCR,SQL,Blockchain,TTS systems
+Which GenAI tool generates videos?,Runway,NumPy,TensorFlow,Flask,Runway
+Which is NOT a GenAI use case?,Sorting algorithms,Text generation,Image synthesis,Music generation,Sorting algorithms
+Which company integrated GenAI into Office tools?,Microsoft,Apple,IBM,Oracle,Microsoft
+Which GenAI application is used in healthcare?,Drug discovery,Sorting patients,Hospital billing,Bed allocation,Drug discovery
+Which GenAI tool summarizes text?,ChatGPT,NumPy,Excel,SQL,ChatGPT
+What is tokenization in GenAI?,Breaking text into smaller units,Encrypting,Sorting,Merging datasets,Breaking text into smaller units
+Which hardware accelerates GenAI training?,GPU,SSD,RAM,CPU only,GPU
+Which GenAI tool generates music?,Jukebox,TensorFlow,Pandas,Scikit-learn,Jukebox
+What is the danger of overfitting in GenAI?,Poor generalization,Fast responses,Duplicate answers,Encrypted output,Poor generalization
+Which optimization technique is used in transformers?,Adam optimizer,QuickSort,Hashing,DFS,Adam optimizer
+Which dataset type powers LLMs?,Text corpora,Images only,Numerical only,Graphs only,Text corpora
+Which GenAI tool is used for dialogue agents?,LangChain,NumPy,Flask,Spark,LangChain
+Which GenAI tool creates embeddings?,Sentence Transformers,Pandas,Flask,Hadoop,Sentence Transformers
+Which GenAI concept is used in chatbots?,Conversational AI,Database joins,Sorting logs,File compression,Conversational AI
+What is RLHF?,Reinforcement Learning with Human Feedback,Random Learning Hyper Function,Recursive Logic for Hybrid Functions,Rapid LLM High Feature,Reinforcement Learning with Human Feedback
+Which GenAI issue concerns ethics?,Bias and fairness,Sorting speed,Database indexing,Graph size,Bias and fairness
+Which GenAI application helps lawyers?,Contract summarization,Sorting clients,Printing bills,Server hosting,Contract summarization
+Which company integrated GenAI into Photoshop?,Adobe,Microsoft,Apple,Google,Adobe
+Which technique reduces GenAI costs?,Model distillation,Sorting speed,Cloud hosting,File compression,Model distillation
+Which GenAI tool helps with reasoning?,Chain-of-thought prompting,Sorting,Regression,Encryption,Chain-of-thought prompting
+What is grounding in GenAI?,Linking outputs to real-world data,Encrypting text,Sorting queries,Compressing models,Linking outputs to real-world data
+Which GenAI tool is used in education?,Personalized tutoring systems,Sorting exams,Server management,Database joins,Personalized tutoring systems
+Which GenAI tool creates 3D assets?,Point-E,Scikit-learn,Excel,Flask,Point-E
+Which GenAI evaluation metric is common?,Perplexity,Sorting speed,Memory size,CPU usage,Perplexity
+Which GenAI tool is used in search engines?,Embedding models,Sorting,Flask,Excel,Embedding models
+What is jailbreak in GenAI context?,Bypassing model restrictions,Breaking phones,Encrypting queries,Sorting data,Bypassing model restrictions
